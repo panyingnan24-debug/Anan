@@ -1,0 +1,12 @@
+{
+    "slug":  "personal-assistant",
+    "displayName":  "Personal Assistant",
+    "downloads":  6778,
+    "stars":  2,
+    "installs":  230,
+    "source":  "https://clawhub.ai/api/v1/skills/personal-assistant",
+    "download":  "https://clawhub.ai/api/v1/download?slug=personal-assistant",
+    "selectedBecause":  "community/Douyin practical term: personal-assistant",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:20:01"
+}

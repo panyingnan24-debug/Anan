@@ -1,0 +1,12 @@
+{
+    "slug":  "fl-multi-agent-orchestrator",
+    "displayName":  "Multi-Agent Orchestrator",
+    "downloads":  1302,
+    "stars":  0,
+    "installs":  47,
+    "source":  "https://clawhub.ai/api/v1/skills/fl-multi-agent-orchestrator",
+    "download":  "https://clawhub.ai/api/v1/download?slug=fl-multi-agent-orchestrator",
+    "selectedBecause":  "community/Douyin practical search: agent-orchestrator",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:20:42"
+}

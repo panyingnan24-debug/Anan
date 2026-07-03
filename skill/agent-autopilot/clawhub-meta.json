@@ -1,0 +1,12 @@
+{
+    "slug":  "agent-autopilot",
+    "displayName":  "Agent Autopilot",
+    "downloads":  5905,
+    "stars":  1,
+    "installs":  205,
+    "source":  "https://clawhub.ai/api/v1/skills/agent-autopilot",
+    "download":  "https://clawhub.ai/api/v1/download?slug=agent-autopilot",
+    "selectedBecause":  "community/Douyin practical term: agent-autopilot",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:23:33"
+}

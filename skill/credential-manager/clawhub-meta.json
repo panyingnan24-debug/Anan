@@ -1,0 +1,12 @@
+{
+    "slug":  "credential-manager",
+    "displayName":  "Credential Manager",
+    "downloads":  5854,
+    "stars":  2,
+    "installs":  191,
+    "source":  "https://clawhub.ai/api/v1/skills/credential-manager",
+    "download":  "https://clawhub.ai/api/v1/download?slug=credential-manager",
+    "selectedBecause":  "community/Douyin practical term: credential-manager",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:23:46"
+}

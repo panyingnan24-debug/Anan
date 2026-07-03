@@ -1,0 +1,12 @@
+{
+    "slug":  "openclaw-backup",
+    "displayName":  "OpenClaw Backup",
+    "downloads":  31050,
+    "stars":  87,
+    "installs":  1010,
+    "source":  "https://clawhub.ai/api/v1/skills/openclaw-backup",
+    "download":  "https://clawhub.ai/api/v1/download?slug=openclaw-backup",
+    "selectedBecause":  "Douyin transcript mention: backup / rollback / restore safety",
+    "collectedFrom":  "Douyin search/video transcript: high-praise practical skill mention + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:27:01"
+}

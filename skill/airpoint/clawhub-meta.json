@@ -1,0 +1,12 @@
+{
+    "slug":  "airpoint",
+    "displayName":  "Airpoint",
+    "downloads":  2631,
+    "stars":  5,
+    "installs":  98,
+    "source":  "https://clawhub.ai/api/v1/skills/airpoint",
+    "download":  "https://clawhub.ai/api/v1/download?slug=airpoint",
+    "selectedBecause":  "community/Douyin practical term: airpoint",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:23:35"
+}

@@ -1,0 +1,12 @@
+{
+    "slug":  "github-repos",
+    "displayName":  "GitHub",
+    "downloads":  2303,
+    "stars":  32,
+    "installs":  84,
+    "source":  "https://clawhub.ai/api/v1/skills/github-repos",
+    "download":  "https://clawhub.ai/api/v1/download?slug=github-repos",
+    "selectedBecause":  "community/Douyin practical search: github",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:19:22"
+}

@@ -1,0 +1,12 @@
+{
+    "slug":  "linear",
+    "displayName":  "Linear",
+    "downloads":  14957,
+    "stars":  19,
+    "installs":  505,
+    "source":  "https://clawhub.ai/api/v1/skills/linear",
+    "download":  "https://clawhub.ai/api/v1/download?slug=linear",
+    "selectedBecause":  "community/Douyin practical term: linear",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:19:51"
+}

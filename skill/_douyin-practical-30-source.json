@@ -1,0 +1,221 @@
+{
+    "note":  "Curated batch from Douyin search/video transcript signals and community-practical recommendations. I prioritized practical, high-praise categories: browser/login state, backup/rollback, self-improvement/memory, command/workflow center, docs/diagram/UI/code productivity, GitHub/Linear/mail integrations, token/cost optimization.",
+    "douyinSignals":  [
+                          "Douyin result: high-like video about trying 200+ OpenClaw/lobster skills and keeping 8, mentioning Agent Browser, BB Pro/Browserbase, Skill Vetter, memory/self-improvement, Command Center, backup/rollback style tools.",
+                          "Douyin result themes: recommended self-use skills, download-highest skills, WeChat reading/content tools, practical browser/document/automation workflows."
+                      ],
+    "addedCount":  30,
+    "added":  [
+                  {
+                      "slug":  "using-superpowers",
+                      "displayName":  "Using Superpowers",
+                      "downloads":  33160,
+                      "stars":  61,
+                      "reason":  "Douyin/community high-praise utility: superpowers workflow boost"
+                  },
+                  {
+                      "slug":  "openclaw-backup",
+                      "displayName":  "OpenClaw Backup",
+                      "downloads":  31050,
+                      "stars":  87,
+                      "reason":  "Douyin transcript mention: backup / rollback / restore safety"
+                  },
+                  {
+                      "slug":  "agent-memory",
+                      "displayName":  "Agent Memory",
+                      "downloads":  30996,
+                      "stars":  33,
+                      "reason":  "community/Douyin practical term: agent-memory"
+                  },
+                  {
+                      "slug":  "diagram-generator",
+                      "displayName":  "diagram-generator",
+                      "downloads":  28397,
+                      "stars":  46,
+                      "reason":  "community/Douyin practical term: diagram-generator"
+                  },
+                  {
+                      "slug":  "browserbase",
+                      "displayName":  "Browserbase Persist with captcha",
+                      "downloads":  22153,
+                      "stars":  2,
+                      "reason":  "Douyin transcript mention: BB Pro / browser login state / browser automation"
+                  },
+                  {
+                      "slug":  "github-api",
+                      "displayName":  "GitHub",
+                      "downloads":  16637,
+                      "stars":  47,
+                      "reason":  "community/Douyin practical search: github"
+                  },
+                  {
+                      "slug":  "linear",
+                      "displayName":  "Linear",
+                      "downloads":  14957,
+                      "stars":  19,
+                      "reason":  "community/Douyin practical term: linear"
+                  },
+                  {
+                      "slug":  "cellcog",
+                      "displayName":  "Cellcog",
+                      "downloads":  14548,
+                      "stars":  8,
+                      "reason":  "community/Douyin practical term: cellcog"
+                  },
+                  {
+                      "slug":  "document-pro",
+                      "displayName":  "Document Pro",
+                      "downloads":  14175,
+                      "stars":  14,
+                      "reason":  "community/Douyin practical term: document-pro"
+                  },
+                  {
+                      "slug":  "antigravity-image-gen",
+                      "displayName":  "Antigravity Image Generator",
+                      "downloads":  13546,
+                      "stars":  20,
+                      "reason":  "community/Douyin practical term: antigravity-image-gen"
+                  },
+                  {
+                      "slug":  "humanizer-zh",
+                      "displayName":  "humanizer-zh",
+                      "downloads":  12986,
+                      "stars":  25,
+                      "reason":  "community/Douyin practical term: humanizer-zh"
+                  },
+                  {
+                      "slug":  "self-evolving-skill",
+                      "displayName":  "Self Evolving Skill",
+                      "downloads":  12849,
+                      "stars":  34,
+                      "reason":  "community/Douyin practical term: self-evolving-skill"
+                  },
+                  {
+                      "slug":  "openclaw-agent-optimize",
+                      "displayName":  "Openclaw Agent Optimize",
+                      "downloads":  12755,
+                      "stars":  50,
+                      "reason":  "community/Douyin practical term: openclaw-agent-optimize"
+                  },
+                  {
+                      "slug":  "adaptive-reasoning",
+                      "displayName":  "Adaptive Reasoning",
+                      "downloads":  12524,
+                      "stars":  10,
+                      "reason":  "community/Douyin practical term: adaptive-reasoning"
+                  },
+                  {
+                      "slug":  "neural-memory",
+                      "displayName":  "Neural Memory",
+                      "downloads":  12387,
+                      "stars":  10,
+                      "reason":  "community/Douyin practical term: neural-memory"
+                  },
+                  {
+                      "slug":  "openclaw-token-optimizer",
+                      "displayName":  "OpenClaw Token Optimizer",
+                      "downloads":  11727,
+                      "stars":  30,
+                      "reason":  "community/Douyin practical term: openclaw-token-optimizer"
+                  },
+                  {
+                      "slug":  "token-optimizer",
+                      "displayName":  "Tokenoptimizer",
+                      "downloads":  11200,
+                      "stars":  27,
+                      "reason":  "community/Douyin practical term: token-optimizer"
+                  },
+                  {
+                      "slug":  "gemini-deep-research",
+                      "displayName":  "Gemini Deep Research",
+                      "downloads":  9635,
+                      "stars":  30,
+                      "reason":  "community/Douyin practical term: gemini-deep-research"
+                  },
+                  {
+                      "slug":  "ui-audit",
+                      "displayName":  "UI Audit",
+                      "downloads":  9333,
+                      "stars":  22,
+                      "reason":  "community/Douyin practical term: ui-audit"
+                  },
+                  {
+                      "slug":  "reflect-learn",
+                      "displayName":  "Reflect",
+                      "downloads":  8109,
+                      "stars":  14,
+                      "reason":  "community/Douyin practical term: reflect-learn"
+                  },
+                  {
+                      "slug":  "personal-assistant",
+                      "displayName":  "Personal Assistant",
+                      "downloads":  6778,
+                      "stars":  2,
+                      "reason":  "community/Douyin practical term: personal-assistant"
+                  },
+                  {
+                      "slug":  "agent-autopilot",
+                      "displayName":  "Agent Autopilot",
+                      "downloads":  5905,
+                      "stars":  1,
+                      "reason":  "community/Douyin practical term: agent-autopilot"
+                  },
+                  {
+                      "slug":  "credential-manager",
+                      "displayName":  "Credential Manager",
+                      "downloads":  5854,
+                      "stars":  2,
+                      "reason":  "community/Douyin practical term: credential-manager"
+                  },
+                  {
+                      "slug":  "codeconductor",
+                      "displayName":  "CodeConductor.ai",
+                      "downloads":  5022,
+                      "stars":  0,
+                      "reason":  "Douyin/community practical utility: coding workflow assistant"
+                  },
+                  {
+                      "slug":  "airpoint",
+                      "displayName":  "Airpoint",
+                      "downloads":  2631,
+                      "stars":  5,
+                      "reason":  "community/Douyin practical term: airpoint"
+                  },
+                  {
+                      "slug":  "agentmail-cli",
+                      "displayName":  "agentmail-cli",
+                      "downloads":  2446,
+                      "stars":  6,
+                      "reason":  "community/Douyin practical search: agentmail"
+                  },
+                  {
+                      "slug":  "github-repos",
+                      "displayName":  "GitHub",
+                      "downloads":  2303,
+                      "stars":  32,
+                      "reason":  "community/Douyin practical search: github"
+                  },
+                  {
+                      "slug":  "ship-learn-next",
+                      "displayName":  "Ship Learn Next",
+                      "downloads":  1363,
+                      "stars":  0,
+                      "reason":  "community/Douyin practical term: ship-learn-next"
+                  },
+                  {
+                      "slug":  "fl-multi-agent-orchestrator",
+                      "displayName":  "Multi-Agent Orchestrator",
+                      "downloads":  1302,
+                      "stars":  0,
+                      "reason":  "community/Douyin practical search: agent-orchestrator"
+                  },
+                  {
+                      "slug":  "agentmail-to-inbox-ops",
+                      "displayName":  "Agentmail.to Inbox Ops",
+                      "downloads":  827,
+                      "stars":  2,
+                      "reason":  "community/Douyin practical search: agentmail"
+                  }
+              ],
+    "collectedAt":  "2026-07-03T18:30:08"
+}

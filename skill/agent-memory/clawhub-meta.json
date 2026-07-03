@@ -1,0 +1,12 @@
+{
+    "slug":  "agent-memory",
+    "displayName":  "Agent Memory",
+    "downloads":  30996,
+    "stars":  33,
+    "installs":  998,
+    "source":  "https://clawhub.ai/api/v1/skills/agent-memory",
+    "download":  "https://clawhub.ai/api/v1/download?slug=agent-memory",
+    "selectedBecause":  "community/Douyin practical term: agent-memory",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:23:29"
+}

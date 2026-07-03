@@ -1,0 +1,12 @@
+{
+    "slug":  "codeconductor",
+    "displayName":  "CodeConductor.ai",
+    "downloads":  5022,
+    "stars":  0,
+    "installs":  164,
+    "source":  "https://clawhub.ai/api/v1/skills/codeconductor",
+    "download":  "https://clawhub.ai/api/v1/download?slug=codeconductor",
+    "selectedBecause":  "Douyin/community practical utility: coding workflow assistant",
+    "collectedFrom":  "Douyin search/video transcript: high-praise practical skill mention + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:29:46"
+}

@@ -1,0 +1,12 @@
+{
+    "slug":  "ui-audit",
+    "displayName":  "UI Audit",
+    "downloads":  9333,
+    "stars":  22,
+    "installs":  341,
+    "source":  "https://clawhub.ai/api/v1/skills/ui-audit",
+    "download":  "https://clawhub.ai/api/v1/download?slug=ui-audit",
+    "selectedBecause":  "community/Douyin practical term: ui-audit",
+    "collectedFrom":  "Douyin/community-practical roundup terms + ClawHub verified downloadable package",
+    "collectedAt":  "2026-07-03T18:20:12"
+}
