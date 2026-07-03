@@ -1,0 +1,382 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>热门 Skill 功能清单 60</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17202a;
+      --muted: #64707d;
+      --line: #d9e0e7;
+      --paper: #f7f4ef;
+      --surface: #ffffff;
+      --teal: #047c7b;
+      --gold: #bd8b13;
+      --shadow: 0 14px 34px rgba(23, 32, 42, 0.08);
+      font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      border-bottom: 1px solid var(--line);
+      background: rgba(247, 244, 239, 0.94);
+      backdrop-filter: blur(14px);
+    }
+
+    .wrap {
+      width: min(1180px, calc(100vw - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .brand strong { font-size: 1rem; }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 0.82rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .meta-link {
+      color: var(--teal);
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    header {
+      padding: 34px 0 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 28px;
+      align-items: end;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.2rem, 6vw, 5rem);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 760px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 1rem;
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .metric {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .metric span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .metric strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 220px;
+      gap: 12px;
+      margin: 10px 0 20px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      height: 46px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      padding: 0 13px;
+      outline-color: var(--teal);
+    }
+
+    .type-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .type-chip {
+      min-height: 32px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0 12px;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .type-chip.active {
+      border-color: var(--teal);
+      background: #e4f3ef;
+      color: var(--teal);
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding-bottom: 36px;
+    }
+
+    .card {
+      display: grid;
+      gap: 12px;
+      min-height: 235px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.18rem;
+      letter-spacing: 0;
+    }
+
+    .type {
+      flex: 0 0 auto;
+      border-radius: 999px;
+      padding: 5px 9px;
+      color: #ffffff;
+      background: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .function {
+      margin: 0;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    .keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .keywords span {
+      border-radius: 999px;
+      background: #f0f2f4;
+      padding: 4px 8px;
+      color: #4f5c68;
+      font-size: 0.78rem;
+    }
+
+    .prompt {
+      margin: 0;
+      border-left: 3px solid var(--gold);
+      padding-left: 10px;
+      color: #4b3f25;
+      line-height: 1.6;
+      font-size: 0.92rem;
+    }
+
+    .empty {
+      display: none;
+      padding: 32px;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.64);
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 22px 0 34px;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 820px) {
+      header,
+      .summary,
+      .grid,
+      .controls { grid-template-columns: 1fr; }
+      .topbar .wrap {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .card-head { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <strong>Skill Function Radar</strong>
+        <span>60 个 skill，30 个类型，每类 2 个，只保留功能说明</span>
+      </div>
+      <a class="meta-link" href="data/douyin-hot-skills-50.json">查看 JSON 数据</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header>
+      <div>
+        <h1>热门 Skill 功能清单 60</h1>
+        <p class="lead">这份清单按功能场景整理，每个 skill 只标注它能做什么、适合哪些关键词，以及可以直接拿来用的提示词。</p>
+      </div>
+      <div class="summary" aria-label="overview metrics">
+        <div class="metric"><span>Skill 数量</span><strong id="skillCount">60</strong></div>
+        <div class="metric"><span>类型数量</span><strong id="typeCount">30</strong></div>
+        <div class="metric"><span>每类数量</span><strong>2</strong></div>
+        <div class="metric"><span>展示字段</span><strong>功能</strong></div>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="filters">
+      <input id="searchInput" type="search" placeholder="搜索 skill、类型、关键词或功能">
+      <select id="typeSelect" aria-label="按类型筛选"></select>
+    </section>
+
+    <section id="typeStrip" class="type-strip" aria-label="类型快捷筛选"></section>
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <p id="empty" class="empty">没有匹配结果，换个关键词试试。</p>
+  </main>
+
+  <footer>
+    <div class="wrap">字段说明：名称用于识别 skill；类型用于归类；关键词用于检索；功能说明这个 skill 能完成的事情；提示词用于快速调用。</div>
+  </footer>
+
+  <script>
+    const skills = [{"id":"ai-agent-miniapp","name":"AI 智能体小程序封装","type":"AI 智能体","keywords":["AI智能体变现","小程序会员","按次对话"],"function":"把一个聊天/工具型智能体包装成可体验、可付费的小程序方案。","starterPrompt":"帮我设计一个 AI 智能体小程序，从用户场景、免费体验、会员权益到转化话术都列出来。"},{"id":"ai-workflow-operator","name":"AI 自动运营工作流","type":"AI 智能体","keywords":["AI自动运营","爆款拆解","多平台发布"],"function":"用 AI 拆解爆款、生成脚本、整理素材并形成发布计划。","starterPrompt":"给我搭一个短视频自动运营工作流，包含输入、AI处理步骤、人工审核点和发布节奏。"},{"id":"ai-image-commerce","name":"AI 图文带货素材","type":"AI 内容生成","keywords":["AI图文变现","即梦AI","短视频挂载"],"function":"生成商品图、场景图、标题和卖点，用于图文/短视频带货。","starterPrompt":"基于这个商品，生成 5 套适合抖音图文带货的主图创意、标题和卖点。"},{"id":"ai-avatar-spokesperson","name":"AI 口播数字人","type":"AI 内容生成","keywords":["AI口播","不出镜自媒体","数字人"],"function":"把文字脚本转成稳定口播视频，适合知识号、种草号和矩阵号。","starterPrompt":"把这段内容改成 60 秒 AI 口播脚本，包含开头钩子、三段信息和结尾引导。"},{"id":"capcut-trend-effects","name":"剪映热门特效复刻","type":"短视频剪辑","keywords":["热门剪辑","剪映教程","热门特效"],"function":"拆解热门视频里的转场、踩点、画中画和文字动效，并复刻成模板。","starterPrompt":"帮我拆解这个热门剪辑效果，需要哪些素材、剪映步骤和参数？"},{"id":"short-video-quality-edit","name":"高清画质与节奏剪辑","type":"短视频剪辑","keywords":["高清画质教程","剪辑节奏","发布方法"],"function":"优化素材清晰度、节奏点、字幕密度和导出参数，提升完播观感。","starterPrompt":"请按 30 秒短视频标准优化我的剪辑节奏，标出卡点、字幕和转场建议。"},{"id":"viral-video-breakdown","name":"爆款视频拆解","type":"爆款内容运营","keywords":["爆款视频拆解","自媒体干货","案例分析"],"function":"从选题、开头、结构、情绪、评论区和转化点拆解一个爆款。","starterPrompt":"帮我把这个爆款视频拆成选题、钩子、结构、爆点、转化和可复用模板。"},{"id":"viral-script-remix","name":"爆款脚本改写","type":"爆款内容运营","keywords":["爆款改写","短视频文案","自媒体工作流"],"function":"把爆款结构迁移到新的产品、行业或人设，避免照搬内容。","starterPrompt":"参考这个爆款结构，为我的行业改写 5 条不重复的短视频脚本。"},{"id":"douyin-account-positioning","name":"抖音起号定位","type":"账号增长","keywords":["抖音起号","账号定位","对标账号"],"function":"定义人设、受众、内容栏目、首批选题和数据复盘口径。","starterPrompt":"帮我为一个新抖音号做起号定位：目标人群、账号人设、栏目和前 20 条选题。"},{"id":"creative-inspiration-mining","name":"创作灵感选题库","type":"账号增长","keywords":["创作灵感","选题库","对标账号"],"function":"按领域收集热点、痛点、问题句和评论区需求，形成可发选题库。","starterPrompt":"根据我的账号方向，生成一个 30 天抖音选题库，并标注每条的开头钩子。"},{"id":"live-commerce-script","name":"直播带货话术","type":"直播电商","keywords":["直播带货","转化话术","逼单节奏"],"function":"设计开场、留人、讲品、互动、异议处理和成交催单话术。","starterPrompt":"为这个产品写一套 60 分钟直播带货话术，包含节奏表和关键转化句。"},{"id":"douyin-shop-card-optimization","name":"抖音小店商品卡优化","type":"直播电商","keywords":["抖音小店","商品卡","转化优化"],"function":"优化标题、主图、卖点、价格锚点和评价呈现，提升点击到下单。","starterPrompt":"帮我诊断这个商品卡，给出标题、主图、卖点和转化链路优化建议。"},{"id":"local-life-review-script","name":"本地生活探店脚本","type":"本地生活","keywords":["探店","团购达人","本地生活"],"function":"为餐饮、丽人、休闲娱乐门店生成探店镜头表和转化脚本。","starterPrompt":"为这家店写一条 45 秒探店脚本，突出环境、招牌、价格和团购引导。"},{"id":"group-buying-creator-ops","name":"团购达人运营","type":"本地生活","keywords":["团购达人","探店变现","本地商家"],"function":"筛选门店、设计探店 SOP、发布节奏与数据复盘模板。","starterPrompt":"帮我制定团购达人一周运营计划，包含选店、拍摄、发布和复盘表。"},{"id":"ai-poster-visualization","name":"AI 海报视觉化","type":"设计视觉","keywords":["AI海报","创意视觉","视觉化"],"function":"把文字卖点转成海报构图、色彩、视觉元素和生成提示词。","starterPrompt":"把这段产品说明转成 3 个 AI 海报方案，每个给构图、文案和提示词。"},{"id":"logo-ip-character-design","name":"Logo 与 IP 角色设计","type":"设计视觉","keywords":["Logo设计","IP角色","AI设计"],"function":"为账号或产品生成 logo 方向、IP 人设和可持续视觉规范。","starterPrompt":"给这个账号设计 3 套 Logo/IP 角色方向，包含风格关键词和应用场景。"},{"id":"ai-motion-comic","name":"AI 动态漫制作","type":"动态漫/短剧","keywords":["AI动态漫","短剧变现","动态漫训练营"],"function":"把故事脚本拆成角色、分镜、画面、配音和动态化流程。","starterPrompt":"把这个故事改成 8 镜头 AI 动态漫脚本，含画面提示词和旁白。"},{"id":"short-drama-storyboard","name":"短剧分镜策划","type":"动态漫/短剧","keywords":["短剧分镜","AI短剧","剧情反转"],"function":"设计冲突、反转、集尾钩子和分镜表，适合短剧号批量生产。","starterPrompt":"根据这个题材写一集 90 秒短剧分镜，必须有前 3 秒钩子和结尾反转。"},{"id":"mobile-shooting-basics","name":"手机拍摄基础","type":"摄影拍摄","keywords":["手机拍摄","拍摄剪辑","记录生活"],"function":"讲清构图、光线、运镜、收音和拍摄清单，让普通手机也能出片。","starterPrompt":"给我一份手机拍摄清单，主题是生活记录，包含镜头、机位和拍摄顺序。"},{"id":"daily-vlog-storytelling","name":"生活 Vlog 叙事","type":"摄影拍摄","keywords":["生活记录","Vlog剪辑","把生活拍成电影"],"function":"把普通日常组织成开头、过程、细节和情绪收束。","starterPrompt":"把我今天的日程改成一条生活 Vlog 脚本，标出必拍细节和字幕。"},{"id":"emotional-copywriting","name":"情感文案写作","type":"文案写作","keywords":["短视频文案","情感文案","开头钩子"],"function":"写有情绪、转折和共鸣的短视频文案，适合口播和图文。","starterPrompt":"围绕这个主题写 10 条抖音情感文案，每条 80 字内，开头要抓人。"},{"id":"product-seeding-copy","name":"种草带货文案","type":"文案写作","keywords":["种草文案","带货脚本","产品卖点"],"function":"把产品功能转成使用场景、痛点、证据和购买理由。","starterPrompt":"根据这个产品参数，写 8 条抖音种草文案，分别面向不同用户痛点。"},{"id":"new-media-freelance","name":"新媒体接单服务","type":"新媒体自由职业","keywords":["新媒体接单","自由职业","转岗"],"function":"设计可售卖的新媒体服务包，如代运营、文案、剪辑和图文。","starterPrompt":"帮我设计 3 个新媒体接单服务套餐，包含交付物、报价逻辑和获客话术。"},{"id":"social-content-calendar","name":"社媒内容日历","type":"新媒体自由职业","keywords":["内容日历","新媒体运营","月度选题"],"function":"按客户行业生成月度内容日历、栏目和发布节奏。","starterPrompt":"为这个品牌做 30 天社媒内容日历，按抖音、小红书、视频号分别规划。"},{"id":"excel-office-basics","name":"Excel 表格入门到实用","type":"办公电脑","keywords":["电脑小白","表格","办公技能"],"function":"掌握常用表格清洗、公式、透视表和汇总报表。","starterPrompt":"给我一套零基础 Excel 学习路线，按 7 天安排练习和成果。"},{"id":"ppt-report-builder","name":"PPT 汇报制作","type":"办公电脑","keywords":["办公技能","汇报PPT","视觉化"],"function":"把资料整理成结构清晰、图表明确、适合汇报的演示稿。","starterPrompt":"把这些资料整理成 10 页 PPT 大纲，包含每页标题、要点和图表建议。"},{"id":"ecommerce-product-selection","name":"带货选品分析","type":"电商技能","keywords":["电子商务","带货选品","抖音小店"],"function":"分析产品毛利、受众、内容可拍性、竞争强度和售后风险。","starterPrompt":"帮我评估这 5 个商品哪个适合抖音带货，给出选品评分表。"},{"id":"shelf-ecommerce-listing","name":"货架电商商品页","type":"电商技能","keywords":["电子商务","商品详情","转化率"],"function":"优化商品标题、详情结构、FAQ、利益点和下单理由。","starterPrompt":"根据这个商品，写一个高转化商品详情页结构和标题关键词。"},{"id":"knowledge-ip-builder","name":"知识型个人 IP","type":"个人 IP","keywords":["个人账号","知识分享","学习曲线"],"function":"把个人经验包装成持续输出的知识栏目和信任资产。","starterPrompt":"帮我设计一个知识型个人 IP，包含人设、栏目、内容边界和首月选题。"},{"id":"growth-journey-content","name":"成长记录内容","type":"个人 IP","keywords":["女性成长","自律","技能改变生活"],"function":"把学习过程本身做成内容，形成真实、连续的成长叙事。","starterPrompt":"把我学习一个新技能的 30 天过程设计成抖音更新计划。"},{"id":"practical-english-learning","name":"实用英语学习","type":"语言沟通","keywords":["学英语","实用口语","成人学习"],"function":"围绕工作、旅行、直播、客服等场景学习可用英语。","starterPrompt":"给我一套 30 天成人实用英语计划，每天有场景对话和复习任务。"},{"id":"public-speaking-expression","name":"演讲与表达","type":"语言沟通","keywords":["沟通表达","演讲","口播"],"function":"训练结构表达、口播状态、故事讲述和说服力。","starterPrompt":"帮我把这个观点改成 3 分钟演讲稿，并给出口播训练方法。"},{"id":"makeup-service-basics","name":"化妆服务基础","type":"美业手艺","keywords":["学化妆","美业","接单"],"function":"掌握日常妆、通勤妆、拍摄妆和客户沟通流程。","starterPrompt":"给我一份化妆接单学习路线，包含工具清单、练习计划和作品集方向。"},{"id":"nail-lash-service","name":"美甲美睫服务","type":"美业手艺","keywords":["学美甲","美睫","复购"],"function":"学习基础款、流行款、卫生流程、客单价设计和复购维护。","starterPrompt":"帮我设计一个美甲美睫新手学习计划，目标是 60 天能接基础单。"},{"id":"fitness-plan-coach","name":"健身计划制定","type":"健康运动","keywords":["健身","运动习惯","自我投资"],"function":"按体能、目标和时间制定可执行训练计划与打卡反馈。","starterPrompt":"根据我的身高体重、目标和时间，制定 4 周健身计划和打卡表。"},{"id":"yoga-aerobics-routine","name":"瑜伽跳操跟练","type":"健康运动","keywords":["瑜伽","跳操","跑步"],"function":"设计低门槛跟练流程，适合居家、自律打卡和内容输出。","starterPrompt":"帮我做一套 20 分钟居家瑜伽/跳操流程，适合新手每天跟练。"},{"id":"postpartum-babycare","name":"月嫂育婴基础","type":"家政护理","keywords":["月嫂","育婴师","住家保姆"],"function":"整理母婴护理、喂养、作息、沟通和证书学习路径。","starterPrompt":"给我一份月嫂/育婴师入门路线，包含要学的技能、证书和实操场景。"},{"id":"eldercare-homecare","name":"长护险与居家护理","type":"家政护理","keywords":["长护险护理","居家护理","养老服务"],"function":"学习老年照护、基础康复、风险预防和服务记录。","starterPrompt":"帮我梳理居家护理人员需要掌握的基础技能和服务流程。"},{"id":"home-renovation-basics","name":"家装施工基础","type":"家装维修","keywords":["家装技术","学技术","无学历门槛"],"function":"理解水电、泥木、油漆、安装等基础流程与安全规范。","starterPrompt":"给我一份家装技术入门路线，按工种列出学习顺序和实操注意事项。"},{"id":"home-organization-service","name":"收纳整理服务","type":"家装维修","keywords":["收纳整理","居家服务","动手型爱好"],"function":"为家庭空间做分类、动线、收纳方案和服务报价。","starterPrompt":"帮我设计一个衣柜收纳整理服务 SOP，包含沟通、测量、执行和复盘。"},{"id":"special-education-assistant","name":"特殊儿童教育辅助","type":"教育培训","keywords":["特殊儿童教育","35岁女性","耐心稳定"],"function":"学习陪伴记录、行为观察、家庭沟通和机构助教基础。","starterPrompt":"帮我梳理特殊儿童教育助理的入门技能、日常任务和学习路径。"},{"id":"family-education-coach","name":"家庭教育陪跑","type":"教育培训","keywords":["家庭教育","陪跑","学习规划"],"function":"帮助家长制定学习目标、习惯打卡、沟通反馈和阶段复盘。","starterPrompt":"给一个小学生家庭做 4 周学习陪跑计划，包含目标、打卡和家长沟通话术。"},{"id":"photography-writing-habit","name":"摄影写作输出","type":"创作爱好","keywords":["摄影写作","输出型爱好","个人成长"],"function":"用照片和短文记录主题，培养稳定输出和个人风格。","starterPrompt":"帮我设计 30 天摄影写作挑战，每天一个主题、拍摄提示和短文方向。"},{"id":"drawing-journal-content","name":"绘画手账内容","type":"创作爱好","keywords":["画画","手账","动手型爱好"],"function":"把绘画、手账、生活记录结合成可持续发布的图文内容。","starterPrompt":"给我做一个绘画手账账号的 20 条选题，适合新手边学边发。"},{"id":"dance-learning-routine","name":"舞蹈跟学与教学","type":"音乐舞蹈","keywords":["学舞蹈","跳舞","形体"],"function":"拆动作、练节奏、设计跟学口令，适合自我提升或教学内容。","starterPrompt":"帮我把一支 30 秒舞蹈拆成新手练习步骤和每日训练表。"},{"id":"music-cover-content","name":"乐器/翻唱短视频","type":"音乐舞蹈","keywords":["音乐","翻唱","乐器"],"function":"规划翻唱、练习片段、伴奏选择、收音和发布节奏。","starterPrompt":"帮我做一个 30 天翻唱/乐器练习账号计划，包含选曲和短视频脚本。"},{"id":"ai-report-summary","name":"AI 读报告摘要","type":"数据/效率","keywords":["AI读报告","出摘要","效率神器"],"function":"把长文档转成结论、风险、行动项和汇报材料。","starterPrompt":"请把这份报告压缩成 1 页摘要，包含核心结论、数据证据和行动建议。"},{"id":"information-organization-system","name":"信息整理系统","type":"数据/效率","keywords":["效率神器","信息整理","学习提升"],"function":"建立收集、分类、复盘、输出的个人知识管理流程。","starterPrompt":"帮我搭一个个人信息整理系统，适合每天刷到资料后沉淀成可输出内容。"},{"id":"fun-test-miniapp","name":"趣味测试小程序","type":"小程序/工具变现","keywords":["趣味测试","小程序推广","挂载"],"function":"设计低门槛测试题、结果页、分享点和挂载转化路径。","starterPrompt":"帮我设计一个适合抖音挂载的趣味测试小程序，包括题目、结果和分享话术。"},{"id":"image-tool-miniapp","name":"图文工具小程序","type":"小程序/工具变现","keywords":["图文工具","AI生成","小程序挂载"],"function":"把签名、头像、海报、文案生成等功能做成可传播的小工具。","starterPrompt":"帮我设计一个图文工具小程序 MVP，包含核心功能、用户路径和付费点。"},{"id":"ai-code-reviewer","name":"AI 代码审查助手","type":"程序员 / AI 编程","keywords":["AI编程","代码审查","Bug排查"],"function":"读取代码变更，指出潜在 Bug、边界条件、性能风险和缺失测试，帮助程序员在提交前做一轮高质量自查。","starterPrompt":"请像资深工程师一样审查这段代码，按严重程度列出 Bug、风险、缺失测试和改进建议。"},{"id":"agentic-dev-workflow","name":"智能体开发工作流","type":"程序员 / AI 编程","keywords":["Agentic Coding","需求拆解","自动实现"],"function":"把需求拆成任务清单，让 AI 辅助阅读代码、实现功能、运行测试和整理变更说明，提升端到端开发效率。","starterPrompt":"根据这个需求，帮我拆成开发任务、相关文件、实现步骤、测试计划和交付说明。"},{"id":"typescript-fullstack-feature","name":"TypeScript 全栈功能开发","type":"程序员 / TypeScript 全栈","keywords":["TypeScript","Next.js","全栈开发"],"function":"用 TypeScript 打通前端页面、后端接口、类型定义和数据校验，适合构建可维护的 Web 应用功能。","starterPrompt":"帮我设计一个 TypeScript 全栈功能，包含数据模型、API、前端状态、表单校验和错误处理。"},{"id":"frontend-component-system","name":"前端组件工程化","type":"程序员 / TypeScript 全栈","keywords":["组件库","React","设计系统"],"function":"沉淀可复用组件、状态样式、交互规范和 Storybook 示例，让团队更快搭建一致的前端界面。","starterPrompt":"帮我把这个页面拆成可复用前端组件，并列出 props、状态、交互和测试用例。"},{"id":"python-ai-data-pipeline","name":"Python AI 数据处理","type":"程序员 / Python AI 数据","keywords":["Python","AI数据","ETL"],"function":"用 Python 清洗文本、表格、日志或向量数据，形成可供 AI 应用、分析报表或训练流程使用的数据管道。","starterPrompt":"帮我设计一个 Python 数据处理管道，包含读取、清洗、去重、切分、存储和质量检查。"},{"id":"rag-knowledge-base","name":"RAG 知识库搭建","type":"程序员 / Python AI 数据","keywords":["RAG","向量数据库","知识库"],"function":"把文档、网页或内部资料切分、向量化、检索并接入大模型问答，适合企业知识库和客服助手。","starterPrompt":"帮我设计一个 RAG 知识库方案，包含文档切分、向量库、检索策略、重排和答案引用。"},{"id":"docker-dev-environment","name":"Docker 开发环境封装","type":"程序员 / 云原生 DevOps","keywords":["Docker","容器化","开发环境"],"function":"把项目依赖、数据库、缓存和启动命令封装成一致的容器环境，减少本地配置和部署差异。","starterPrompt":"帮我为这个项目设计 Docker 开发环境，包含 Dockerfile、compose 服务、环境变量和启动流程。"},{"id":"cicd-release-pipeline","name":"CI/CD 自动发布流水线","type":"程序员 / 云原生 DevOps","keywords":["CI/CD","GitHub Actions","自动部署"],"function":"配置自动测试、构建、镜像发布、灰度部署和回滚步骤，让代码从提交到上线更稳定。","starterPrompt":"帮我设计一条 CI/CD 流水线，包含触发条件、测试、构建、部署、回滚和密钥管理。"},{"id":"secure-coding-audit","name":"安全编码审计","type":"程序员 / 安全与测试","keywords":["安全审计","OWASP","漏洞修复"],"function":"检查鉴权、输入校验、权限边界、依赖漏洞和敏感信息泄露，降低上线后的安全风险。","starterPrompt":"请按 OWASP 思路审计这段接口代码，指出漏洞、攻击路径、修复方案和测试用例。"},{"id":"automated-testing-strategy","name":"自动化测试策略","type":"程序员 / 安全与测试","keywords":["单元测试","E2E测试","测试覆盖"],"function":"为核心业务设计单元测试、集成测试和端到端测试，覆盖关键路径、边界条件和回归风险。","starterPrompt":"帮我为这个功能制定自动化测试策略，列出单元测试、集成测试、E2E 测试和 Mock 数据。"}];
+    const grid = document.querySelector("#grid");
+    const empty = document.querySelector("#empty");
+    const searchInput = document.querySelector("#searchInput");
+    const typeSelect = document.querySelector("#typeSelect");
+    const typeStrip = document.querySelector("#typeStrip");
+    const types = ["全部类型", ...new Set(skills.map((skill) => skill.type))];
+    let activeType = "全部类型";
+
+    document.querySelector("#skillCount").textContent = skills.length;
+    document.querySelector("#typeCount").textContent = types.length - 1;
+
+    typeSelect.innerHTML = types.map((type) => '<option value="' + escapeHtml(type) + '">' + escapeHtml(type) + '</option>').join("");
+    typeStrip.innerHTML = types.map((type) => '<button class="type-chip' + (type === activeType ? ' active' : '') + '" type="button" data-type="' + escapeHtml(type) + '">' + escapeHtml(type) + '</button>').join("");
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[char]));
+    }
+
+    function render() {
+      const query = searchInput.value.trim().toLowerCase();
+      const filtered = skills.filter((skill) => {
+        const haystack = [skill.name, skill.type, skill.function, skill.starterPrompt, ...skill.keywords].join(" ").toLowerCase();
+        return (activeType === "全部类型" || skill.type === activeType) && (!query || haystack.includes(query));
+      });
+
+      grid.innerHTML = filtered.map((skill, index) => {
+        const keywordHtml = skill.keywords.map((keyword) => '<span>' + escapeHtml(keyword) + '</span>').join("");
+        return '<article class="card">' +
+          '<div class="card-head">' +
+            '<h2>' + (index + 1) + '. ' + escapeHtml(skill.name) + '</h2>' +
+            '<span class="type">' + escapeHtml(skill.type) + '</span>' +
+          '</div>' +
+          '<div class="keywords">' + keywordHtml + '</div>' +
+          '<p class="function">' + escapeHtml(skill.function) + '</p>' +
+          '<p class="prompt">' + escapeHtml(skill.starterPrompt) + '</p>' +
+        '</article>';
+      }).join("");
+
+      empty.style.display = filtered.length ? "none" : "block";
+      document.querySelectorAll(".type-chip").forEach((button) => {
+        button.classList.toggle("active", button.dataset.type === activeType);
+      });
+      typeSelect.value = activeType;
+    }
+
+    searchInput.addEventListener("input", render);
+    typeSelect.addEventListener("change", () => {
+      activeType = typeSelect.value;
+      render();
+    });
+    typeStrip.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-type]");
+      if (!button) return;
+      activeType = button.dataset.type;
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
+
