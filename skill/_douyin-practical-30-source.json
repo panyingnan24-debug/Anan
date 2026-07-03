@@ -1,5 +1,6 @@
 {
     "note":  "Curated batch from Douyin search/video transcript signals and community-practical recommendations. I prioritized practical, high-praise categories: browser/login state, backup/rollback, self-improvement/memory, command/workflow center, docs/diagram/UI/code productivity, GitHub/Linear/mail integrations, token/cost optimization.",
+    "selectionRule":  "每个抖音项目/同一主题最多保留 1-2 个代表性 skill；优先保留下载量高、实用性强、可通过 ClawHub 下载接口验证的包。",
     "douyinSignals":  [
                           "Douyin result: high-like video about trying 200+ OpenClaw/lobster skills and keeping 8, mentioning Agent Browser, BB Pro/Browserbase, Skill Vetter, memory/self-improvement, Command Center, backup/rollback style tools.",
                           "Douyin result themes: recommended self-use skills, download-highest skills, WeChat reading/content tools, practical browser/document/automation workflows."
@@ -217,5 +218,6 @@
                       "reason":  "community/Douyin practical search: agentmail"
                   }
               ],
-    "collectedAt":  "2026-07-03T18:30:08"
+    "collectedAt":  "2026-07-03T18:30:08",
+    "ruleRecordedAt":  "2026-07-03T18:31:06"
 }
