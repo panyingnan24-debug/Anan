@@ -1,0 +1,11 @@
+{
+    "slug":  "skillscan",
+    "displayName":  "SkillScan",
+    "downloads":  178667,
+    "stars":  39,
+    "installs":  5922,
+    "source":  "https://clawhub.ai/api/v1/skills/skillscan",
+    "download":  "https://clawhub.ai/api/v1/download?slug=skillscan",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:30"
+}

@@ -1,0 +1,11 @@
+{
+    "slug":  "proactive-agent",
+    "displayName":  "Proactive Agent",
+    "downloads":  170611,
+    "stars":  815,
+    "installs":  7160,
+    "source":  "https://clawhub.ai/api/v1/skills/proactive-agent",
+    "download":  "https://clawhub.ai/api/v1/download?slug=proactive-agent",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:33"
+}

@@ -1,0 +1,11 @@
+{
+    "slug":  "find-skills-skill",
+    "displayName":  "Find Skills Skill",
+    "downloads":  52266,
+    "stars":  141,
+    "installs":  1728,
+    "source":  "https://clawhub.ai/api/v1/skills/find-skills-skill",
+    "download":  "https://clawhub.ai/api/v1/download?slug=find-skills-skill",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:42:06"
+}

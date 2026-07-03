@@ -1,0 +1,11 @@
+{
+    "slug":  "ontology",
+    "displayName":  "ontology",
+    "downloads":  191006,
+    "stars":  648,
+    "installs":  7228,
+    "source":  "https://clawhub.ai/api/v1/skills/ontology",
+    "download":  "https://clawhub.ai/api/v1/download?slug=ontology",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:26"
+}

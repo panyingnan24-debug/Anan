@@ -1,0 +1,11 @@
+{
+    "slug":  "agent-phone-call",
+    "displayName":  "Agent Phone Call",
+    "downloads":  73713,
+    "stars":  16,
+    "installs":  2444,
+    "source":  "https://clawhub.ai/api/v1/skills/agent-phone-call",
+    "download":  "https://clawhub.ai/api/v1/download?slug=agent-phone-call",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:39"
+}

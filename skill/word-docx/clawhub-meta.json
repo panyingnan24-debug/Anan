@@ -1,0 +1,11 @@
+{
+    "slug":  "word-docx",
+    "displayName":  "Word / DOCX",
+    "downloads":  82986,
+    "stars":  348,
+    "installs":  2739,
+    "source":  "https://clawhub.ai/api/v1/skills/word-docx",
+    "download":  "https://clawhub.ai/api/v1/download?slug=word-docx",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:06"
+}

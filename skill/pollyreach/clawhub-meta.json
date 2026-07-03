@@ -1,0 +1,11 @@
+{
+    "slug":  "pollyreach",
+    "displayName":  "PollyReach",
+    "downloads":  99569,
+    "stars":  53,
+    "installs":  3198,
+    "source":  "https://clawhub.ai/api/v1/skills/pollyreach",
+    "download":  "https://clawhub.ai/api/v1/download?slug=pollyreach",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:52"
+}

@@ -1,0 +1,11 @@
+{
+    "slug":  "skill-vetter",
+    "displayName":  "Skill Vetter",
+    "downloads":  260926,
+    "stars":  1248,
+    "installs":  11989,
+    "source":  "https://clawhub.ai/api/v1/skills/skill-vetter",
+    "download":  "https://clawhub.ai/api/v1/download?slug=skill-vetter",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:19"
+}

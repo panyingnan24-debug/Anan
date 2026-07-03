@@ -1,0 +1,11 @@
+{
+    "slug":  "free-ride",
+    "displayName":  "Free Ride - Unlimited free AI",
+    "downloads":  67808,
+    "stars":  471,
+    "installs":  2344,
+    "source":  "https://clawhub.ai/api/v1/skills/free-ride",
+    "download":  "https://clawhub.ai/api/v1/download?slug=free-ride",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:44"
+}

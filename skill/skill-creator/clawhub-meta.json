@@ -1,0 +1,11 @@
+{
+    "slug":  "skill-creator",
+    "displayName":  "Skill Creator",
+    "downloads":  93061,
+    "stars":  327,
+    "installs":  3398,
+    "source":  "https://clawhub.ai/api/v1/skills/skill-creator",
+    "download":  "https://clawhub.ai/api/v1/download?slug=skill-creator",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:59"
+}

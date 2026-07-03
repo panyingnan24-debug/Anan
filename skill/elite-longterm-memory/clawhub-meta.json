@@ -1,0 +1,11 @@
+{
+    "slug":  "elite-longterm-memory",
+    "displayName":  "Elite Longterm Memory",
+    "downloads":  62615,
+    "stars":  225,
+    "installs":  2243,
+    "source":  "https://clawhub.ai/api/v1/skills/elite-longterm-memory",
+    "download":  "https://clawhub.ai/api/v1/download?slug=elite-longterm-memory",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:54"
+}

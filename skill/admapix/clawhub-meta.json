@@ -1,0 +1,11 @@
+{
+    "slug":  "admapix",
+    "displayName":  "AdMapix",
+    "downloads":  131516,
+    "stars":  289,
+    "installs":  4273,
+    "source":  "https://clawhub.ai/api/v1/skills/admapix",
+    "download":  "https://clawhub.ai/api/v1/download?slug=admapix",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:44"
+}

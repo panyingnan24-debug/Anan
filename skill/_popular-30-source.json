@@ -1,0 +1,254 @@
+{
+    "source":  "https://clawhub.ai/api/v1/skills?limit=100\u0026sort=downloads\u0026nonSuspiciousOnly=true",
+    "note":  "Douyin search results were not directly machine-downloadable; these are verifiable high-download ClawHub skills.",
+    "addedCount":  30,
+    "added":  [
+                  {
+                      "slug":  "skill-vetter",
+                      "displayName":  "Skill Vetter",
+                      "downloads":  260926,
+                      "stars":  1248
+                  },
+                  {
+                      "slug":  "self-improving",
+                      "displayName":  "Self-Improving + Proactive Agent",
+                      "downloads":  201564,
+                      "stars":  1242
+                  },
+                  {
+                      "slug":  "ontology",
+                      "displayName":  "ontology",
+                      "downloads":  191006,
+                      "stars":  648
+                  },
+                  {
+                      "slug":  "skillscan",
+                      "displayName":  "SkillScan",
+                      "downloads":  178667,
+                      "stars":  39
+                  },
+                  {
+                      "slug":  "proactive-agent",
+                      "displayName":  "Proactive Agent",
+                      "downloads":  170611,
+                      "stars":  815
+                  },
+                  {
+                      "slug":  "weather",
+                      "displayName":  "Weather",
+                      "downloads":  162368,
+                      "stars":  421
+                  },
+                  {
+                      "slug":  "multi-search-engine",
+                      "displayName":  "Multi Search Engine",
+                      "downloads":  155092,
+                      "stars":  742
+                  },
+                  {
+                      "slug":  "agent-browser-clawdbot",
+                      "displayName":  "Agent Browser",
+                      "downloads":  139062,
+                      "stars":  437
+                  },
+                  {
+                      "slug":  "admapix",
+                      "displayName":  "AdMapix",
+                      "downloads":  131516,
+                      "stars":  289
+                  },
+                  {
+                      "slug":  "nano-pdf",
+                      "displayName":  "Nano Pdf",
+                      "downloads":  114127,
+                      "stars":  264
+                  },
+                  {
+                      "slug":  "pollyreach",
+                      "displayName":  "PollyReach",
+                      "downloads":  99569,
+                      "stars":  53
+                  },
+                  {
+                      "slug":  "openclaw-tavily-search",
+                      "displayName":  "Tavily æç´¢",
+                      "downloads":  99113,
+                      "stars":  266
+                  },
+                  {
+                      "slug":  "notion",
+                      "displayName":  "Notion",
+                      "downloads":  93583,
+                      "stars":  264
+                  },
+                  {
+                      "slug":  "skill-creator",
+                      "displayName":  "Skill Creator",
+                      "downloads":  93061,
+                      "stars":  327
+                  },
+                  {
+                      "slug":  "sonoscli",
+                      "displayName":  "Sonoscli",
+                      "downloads":  85309,
+                      "stars":  56
+                  },
+                  {
+                      "slug":  "word-docx",
+                      "displayName":  "Word / DOCX",
+                      "downloads":  82986,
+                      "stars":  348
+                  },
+                  {
+                      "slug":  "prismfy-search",
+                      "displayName":  "Prismfy Web Search | Free Google",
+                      "downloads":  81528,
+                      "stars":  37
+                  },
+                  {
+                      "slug":  "evolver",
+                      "displayName":  "Evolver",
+                      "downloads":  75931,
+                      "stars":  82
+                  },
+                  {
+                      "slug":  "agent-phone-call",
+                      "displayName":  "Agent Phone Call",
+                      "downloads":  73713,
+                      "stars":  16
+                  },
+                  {
+                      "slug":  "free-ride",
+                      "displayName":  "Free Ride - Unlimited free AI",
+                      "downloads":  67808,
+                      "stars":  471
+                  },
+                  {
+                      "slug":  "feishu-evolver-wrapper",
+                      "displayName":  "Feishu Evolver Wrapper",
+                      "downloads":  67507,
+                      "stars":  10
+                  },
+                  {
+                      "slug":  "browser-use",
+                      "displayName":  "Browser Use",
+                      "downloads":  65936,
+                      "stars":  112
+                  },
+                  {
+                      "slug":  "elite-longterm-memory",
+                      "displayName":  "Elite Longterm Memory",
+                      "downloads":  62615,
+                      "stars":  225
+                  },
+                  {
+                      "slug":  "brave-search",
+                      "displayName":  "Brave Search",
+                      "downloads":  60086,
+                      "stars":  190
+                  },
+                  {
+                      "slug":  "youtube-watcher",
+                      "displayName":  "YouTube Watcher",
+                      "downloads":  53437,
+                      "stars":  334
+                  },
+                  {
+                      "slug":  "video-frames",
+                      "displayName":  "Video Frames",
+                      "downloads":  52825,
+                      "stars":  132
+                  },
+                  {
+                      "slug":  "find-skills-skill",
+                      "displayName":  "Find Skills Skill",
+                      "downloads":  52266,
+                      "stars":  141
+                  },
+                  {
+                      "slug":  "slack",
+                      "displayName":  "Slack",
+                      "downloads":  48445,
+                      "stars":  160
+                  },
+                  {
+                      "slug":  "powerpoint-pptx",
+                      "displayName":  "Powerpoint / PPTX",
+                      "downloads":  48030,
+                      "stars":  141
+                  },
+                  {
+                      "slug":  "atxp",
+                      "displayName":  "ATXP",
+                      "downloads":  47417,
+                      "stars":  30
+                  }
+              ],
+    "skipped":  [
+                    {
+                        "slug":  "self-improving-agent",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "github",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "gog",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "humanizer",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "nano-banana-pro",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "obsidian",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "auto-updater",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "baidu-search",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "openai-whisper",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "api-gateway",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "automation-workflows",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "excel-xlsx",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "mcporter",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "desktop-control",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "stock-analysis",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    },
+                    {
+                        "slug":  "imap-smtp-email",
+                        "reason":  "远程服务器返回错误: (409) 冲突。"
+                    }
+                ],
+    "collectedAt":  "2026-07-03T17:42:16"
+}

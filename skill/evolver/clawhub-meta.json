@@ -1,0 +1,11 @@
+{
+    "slug":  "evolver",
+    "displayName":  "Evolver",
+    "downloads":  75931,
+    "stars":  82,
+    "installs":  1598,
+    "source":  "https://clawhub.ai/api/v1/skills/evolver",
+    "download":  "https://clawhub.ai/api/v1/download?slug=evolver",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:35"
+}

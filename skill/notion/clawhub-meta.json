@@ -1,0 +1,11 @@
+{
+    "slug":  "notion",
+    "displayName":  "Notion",
+    "downloads":  93583,
+    "stars":  264,
+    "installs":  3200,
+    "source":  "https://clawhub.ai/api/v1/skills/notion",
+    "download":  "https://clawhub.ai/api/v1/download?slug=notion",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:56"
+}

@@ -1,0 +1,11 @@
+{
+    "slug":  "youtube-watcher",
+    "displayName":  "YouTube Watcher",
+    "downloads":  53437,
+    "stars":  334,
+    "installs":  1648,
+    "source":  "https://clawhub.ai/api/v1/skills/youtube-watcher",
+    "download":  "https://clawhub.ai/api/v1/download?slug=youtube-watcher",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:42:02"
+}

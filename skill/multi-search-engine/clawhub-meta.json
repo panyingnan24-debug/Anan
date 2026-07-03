@@ -1,0 +1,11 @@
+{
+    "slug":  "multi-search-engine",
+    "displayName":  "Multi Search Engine",
+    "downloads":  155092,
+    "stars":  742,
+    "installs":  5472,
+    "source":  "https://clawhub.ai/api/v1/skills/multi-search-engine",
+    "download":  "https://clawhub.ai/api/v1/download?slug=multi-search-engine",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:38"
+}

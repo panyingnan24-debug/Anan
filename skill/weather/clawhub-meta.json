@@ -1,0 +1,11 @@
+{
+    "slug":  "weather",
+    "displayName":  "Weather",
+    "downloads":  162368,
+    "stars":  421,
+    "installs":  6477,
+    "source":  "https://clawhub.ai/api/v1/skills/weather",
+    "download":  "https://clawhub.ai/api/v1/download?slug=weather",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:35"
+}

@@ -1,0 +1,11 @@
+{
+    "slug":  "openclaw-tavily-search",
+    "displayName":  "Tavily æç´¢",
+    "downloads":  99113,
+    "stars":  266,
+    "installs":  3427,
+    "source":  "https://clawhub.ai/api/v1/skills/openclaw-tavily-search",
+    "download":  "https://clawhub.ai/api/v1/download?slug=openclaw-tavily-search",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:40:54"
+}

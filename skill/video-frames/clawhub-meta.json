@@ -1,0 +1,11 @@
+{
+    "slug":  "video-frames",
+    "displayName":  "Video Frames",
+    "downloads":  52825,
+    "stars":  132,
+    "installs":  1606,
+    "source":  "https://clawhub.ai/api/v1/skills/video-frames",
+    "download":  "https://clawhub.ai/api/v1/download?slug=video-frames",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:42:04"
+}

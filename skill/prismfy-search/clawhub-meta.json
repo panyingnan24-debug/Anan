@@ -1,0 +1,11 @@
+{
+    "slug":  "prismfy-search",
+    "displayName":  "Prismfy Web Search | Free Google",
+    "downloads":  81528,
+    "stars":  37,
+    "installs":  2868,
+    "source":  "https://clawhub.ai/api/v1/skills/prismfy-search",
+    "download":  "https://clawhub.ai/api/v1/download?slug=prismfy-search",
+    "collectedFrom":  "ClawHub sort=downloads; used as verifiable replacement for Douyin popular-skill roundup",
+    "collectedAt":  "2026-07-03T17:41:08"
+}
